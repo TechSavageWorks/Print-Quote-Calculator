@@ -131,6 +131,10 @@ Run `node scripts/check-layout.cjs` before committing; CI rejects unexpected tra
 
 This layout-only revision preserves app version 1.6.1, all published assets and the native update identity. Local layout negative controls, calculator/UV/updater JavaScript checks and portable C++ policy/placement tests pass. The Windows workflow validates native build/install/rollback before promotion. Source archives without .git are supported by the layout guard. No new app release is authorized by this cleanup.
 
+## README showcase layout (2026-12-06)
+
+Documentation-only: the README moved to the shared showcase layout (logo `docs/images/logo.png` resized from `assets/Print_Quote_Icon.png`, feature tiles, 2x2 screenshots with the rest in a collapsible, a Download table of the real release assets, a What | Where table) and `docs/REPOSITORY_STANDARDS.md` was replaced with the new shared copy. No version bump, tag or release.
+
 ## Organization-move bridge v1.6.2 (2026-12-05, pending merge and release)
 
 - Purpose: the owner plans to transfer this repository from the TechSavage1989 user account to the TechSavageWorks organization (same repository name). GitHub then 301-redirects github.com/TechSavage1989/Print-Quote-Calculator/... to github.com/TechSavageWorks/Print-Quote-Calculator/..., which 1.6.1 and older reject in the WinHTTP redirect allowlist. 1.6.2 accepts both owners so it keeps updating before and after the move.
