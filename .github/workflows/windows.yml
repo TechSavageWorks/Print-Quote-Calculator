@@ -18,16 +18,13 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  route:
-    # Shared routing: idle SERVER2025 runners first, GitHub-hosted otherwise.
-    uses: TechSavageWorks/.github/.github/workflows/pick-runners.yml@main
-    with:
-      jobs: windows
-      use-server: ${{ vars.USE_SERVER2025 }}
-    secrets: inherit
   windows:
-    needs: route
-    runs-on: ${{ fromJSON(needs.route.outputs.runners).windows }}
+    # GitHub-hosted Windows only: the native update tests, the WebView2 smoke
+    # test and the upgrade qualification need an interactive desktop (the
+    # update helper only accepts a new version once it shows a visible window).
+    # The self-hosted SERVER2025/BUILDVM01 runners are desktop-less services.
+    # See AGENTS.md.
+    runs-on: windows-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4

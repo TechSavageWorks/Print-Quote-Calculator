@@ -10,17 +10,14 @@ on:
 permissions:
   contents: read
 jobs:
-  route:
-    # Shared routing: idle SERVER2025 runners first, GitHub-hosted otherwise.
-    uses: TechSavageWorks/.github/.github/workflows/pick-runners.yml@main
-    with:
-      jobs: real-upgrade
-      use-server: ${{ vars.USE_SERVER2025 }}
-    secrets: inherit
   real-upgrade:
-    needs: route
     if: (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && contains(github.event.workflow_run.head_commit.message, '[release]')) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[qualify]')) || github.event_name == 'workflow_dispatch'
-    runs-on: ${{ fromJSON(needs.route.outputs.runners)['real-upgrade'] }}
+    # GitHub-hosted Windows only: the native update tests, the WebView2 smoke
+    # test and the upgrade qualification need an interactive desktop (the
+    # update helper only accepts a new version once it shows a visible window).
+    # The self-hosted SERVER2025/BUILDVM01 runners are desktop-less services.
+    # See AGENTS.md.
+    runs-on: windows-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
