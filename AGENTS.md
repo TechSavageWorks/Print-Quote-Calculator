@@ -23,6 +23,8 @@ No server setup, Codex CLI automation, unattended workers, payments or API accou
 
 The root is reserved for README.md, AGENTS.md, DEVELOPMENT_HANDOFF.md, manifests, build entry points and the existing tool configuration. src/ holds native host and desktop bridge source; web/ holds calculator UI; assets/ holds icons/resources; scripts/ holds build/package tooling; tests/ holds regression suites; sdk/ and vendor/ hold dependencies. Supplementary guides belong in docs/. Current release notes are docs/releases/RELEASE_NOTES.md; before the next app release archive the previous notes as docs/releases/v<version>.md. Never add versioned notes or build outputs at the root. Keep published package filenames unchanged.
 
+The `windows` and `real-upgrade` CI jobs run on GitHub-hosted `windows-latest`, not the shared self-hosted runner picker. The update helper only accepts a new version after it shows a visible window (`visibleWindow` in src/update_windows.h), and the focus, WebView2 smoke and UI upgrade checks need a desktop too. The self-hosted SERVER2025/BUILDVM01 runners run as desktop-less services, so `tests/update_native.exe` fails there at the healthy-update assertion.
+
 Run `node scripts/check-layout.cjs` before committing; CI rejects unexpected tracked or unignored root entries. Layout-only changes do not increment the app version, create tags/releases, or replace published assets. Do not use a release-trigger commit marker or a release branch for cleanup work.
 
 ## Repository standards (all contributors and AI tools)
