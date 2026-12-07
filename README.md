@@ -59,38 +59,92 @@ For makers and small print shops who want to know what a Resin, FDM or UV print 
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>FDM quote in dark mode, with a custom-price comparison</b><br><img src="docs/images/fdm-dark-mode.png" alt="FDM quote in dark mode, with a custom-price comparison"></td>
-    <td width="50%" align="center"><b>UV printing quote with blanks and ink costs</b><br><img src="docs/images/uv-printing.png" alt="UV printing quote with blanks and ink costs"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>The exported PDF quote, with the logo and itemized costs</b><br><img src="docs/images/pdf-quote.png" alt="The exported PDF quote, with the logo and itemized costs"></td>
-    <td align="center"><b>Saved rates: material, labor, printer and electricity costs</b><br><img src="docs/images/settings-saved-rates.png" alt="Saved rates: material, labor, printer and electricity costs per print type"></td>
-  </tr>
-</table>
+<details>
+<summary>FDM quote in dark mode, with a custom-price comparison</summary>
+
+<img src="docs/images/fdm-dark-mode.png" alt="FDM quote in dark mode, with a custom-price comparison">
+
+</details>
+
+<details>
+<summary>UV printing quote with blanks and ink costs</summary>
+
+<img src="docs/images/uv-printing.png" alt="UV printing quote with blanks and ink costs">
+
+</details>
+
+<details>
+<summary>The exported PDF quote, with the logo and itemized costs</summary>
+
+<img src="docs/images/pdf-quote.png" alt="The exported PDF quote, with the logo and itemized costs">
+
+</details>
+
+<details>
+<summary>Saved rates: material, labor, printer and electricity costs</summary>
+
+<img src="docs/images/settings-saved-rates.png" alt="Saved rates: material, labor, printer and electricity costs per print type">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Fee settings: selling-channel fees and adjustments</b><br><img src="docs/images/settings-fee-settings.png" alt="Fee settings: selling-channel fees and adjustments"></td>
-    <td width="50%" align="center"><b>Converters: length units and filament length to weight</b><br><img src="docs/images/converters.png" alt="Converters: length units and filament length to weight"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Export logo: your own logo for the PDF header</b><br><img src="docs/images/settings-export-logo.png" alt="Export logo: your own logo for the PDF header"></td>
-    <td align="center"><b>UV ink estimate from a reference print</b><br><img src="docs/images/uv-ink-estimate.png" alt="UV ink estimate from a reference print"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Per-ink usage, with optional rate overrides</b><br><img src="docs/images/uv-per-ink-costs.png" alt="Per-ink usage, with optional rate overrides"></td>
-    <td align="center"><b>Blank / substrate unit cost from a pack price</b><br><img src="docs/images/uv-pack-cost.png" alt="Blank / substrate unit cost from a pack price"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Settings transfer: export and import rates, project inputs and logo</b><br><img src="docs/images/settings-transfer.png" alt="Settings transfer: export and import rates, project inputs and logo"></td>
-    <td align="center"><b>Quick guide: how the quote is worked out</b><br><img src="docs/images/settings-quick-guide.png" alt="Quick guide: how the quote is worked out"></td>
-  </tr>
-</table>
+<details>
+<summary>Fee settings: selling-channel fees and adjustments</summary>
+
+<img src="docs/images/settings-fee-settings.png" alt="Fee settings: selling-channel fees and adjustments">
+
+</details>
+
+<details>
+<summary>Converters: length units and filament length to weight</summary>
+
+<img src="docs/images/converters.png" alt="Converters: length units and filament length to weight">
+
+</details>
+
+<details>
+<summary>Export logo: your own logo for the PDF header</summary>
+
+<img src="docs/images/settings-export-logo.png" alt="Export logo: your own logo for the PDF header">
+
+</details>
+
+<details>
+<summary>UV ink estimate from a reference print</summary>
+
+<img src="docs/images/uv-ink-estimate.png" alt="UV ink estimate from a reference print">
+
+</details>
+
+<details>
+<summary>Per-ink usage, with optional rate overrides</summary>
+
+<img src="docs/images/uv-per-ink-costs.png" alt="Per-ink usage, with optional rate overrides">
+
+</details>
+
+<details>
+<summary>Blank / substrate unit cost from a pack price</summary>
+
+<img src="docs/images/uv-pack-cost.png" alt="Blank / substrate unit cost from a pack price">
+
+</details>
+
+<details>
+<summary>Settings transfer: export and import rates, project inputs and logo</summary>
+
+<img src="docs/images/settings-transfer.png" alt="Settings transfer: export and import rates, project inputs and logo">
+
+</details>
+
+<details>
+<summary>Quick guide: how the quote is worked out</summary>
+
+<img src="docs/images/settings-quick-guide.png" alt="Quick guide: how the quote is worked out">
+
+</details>
 </details>
 
 ## Download
